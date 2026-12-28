@@ -1,5 +1,8 @@
 # 🎓 BTK Akademi: C# & Veri Yapıları Uzmanlık Yolculuğu ve Mimari Manifesto
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <div align="center">
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
